@@ -1,0 +1,1 @@
+export const JOTAI_STORAGE_KEY = 'todos:jotai';
