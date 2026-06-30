@@ -1,6 +1,6 @@
-# Todo State Lab
+# Todo State/Testing
 
-Учебный проект: три todo-листа на **Jotai**, **Zustand** и **MobX** с тестами (Jest + RTL + Playwright) и FSD-архитектурой.
+Три todo-листа на **Jotai**, **Zustand** и **MobX** с тестами (Jest + RTL + Playwright) и FSD-архитектурой.
 
 ## Команды
 
@@ -26,13 +26,3 @@ src/
 tests/
   e2e/          — Playwright specs (WIP)
 ```
-
-## Учебный план
-
-Пошаговый план реализации: [`.cursor/docs/todo-state-learning-plan.md`](../.cursor/docs/todo-state-learning-plan.md)
-
-## Текущий статус
-
-- [x] Фаза 0.1–0.4: scaffold, конфиги, FSD-каркас, npm scripts
-- [ ] Фаза 0.5: smoke-тесты
-- [ ] Фаза 1–5: см. учебный план
